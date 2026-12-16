@@ -1,6 +1,8 @@
-git init
-git add ram_dp.v ram_dp_generic.v README.md
-git commit -m "Add dual-port RAM"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/dual-port-ram.git
-git push -u origin main
+Integrated VLSI Designing – Concept to Silicon (Cohort G4-26)
+This repository documents my assignments, RTL implementations, verification exercises, and design milestones completed during the 6-month SURE ProED VLSI Internship (Cohort G4-26).
+
+Internship Overview
+Program: Integrated VLSI Designing – Concept to Silicon
+Organization: SURE ProED
+Cohort: G4-26
+Domain: Digital Design, RTL Coding (Verilog/SystemVerilog), Functional Verification, and ASIC/FPGA Design Flows
